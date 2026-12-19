@@ -1,0 +1,31 @@
+{
+  "file": "sample_mesh_nodes.csv",
+  "sha256": "9220da26b7020be24f33e63ea34f95d57289697fa95c19f687c27c7a2da50c3d",
+  "total_nodes": 8,
+  "tolerance": 0.0001,
+  "bbox": {
+    "x_min": 0.0,
+    "x_max": 10.0,
+    "y_min": 0.0,
+    "y_max": 10.0,
+    "z_min": 0.0,
+    "z_max": 10.00001,
+    "span_x": 10.0,
+    "span_y": 10.0,
+    "span_z": 10.00001
+  },
+  "duplicate_id_count": 0,
+  "duplicate_ids_sample": [],
+  "coincident_node_groups_count": 1,
+  "coincident_node_groups_sample": [
+    [
+      "N6",
+      "N7"
+    ]
+  ],
+  "invalid_row_count": 0,
+  "status": "WARN",
+  "warnings": [
+    "在容差 0.0001 下发现 1 组空间重合节点，请核查交界面是否未建立共享拓扑"
+  ]
+}

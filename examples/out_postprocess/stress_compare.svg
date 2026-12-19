@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="440" viewBox="0 0 820 440">
+<rect width="100%" height="100%" fill="#ffffff" />
+<text x="410.0" y="28" text-anchor="middle" font-family="Microsoft YaHei,Arial" font-size="16" font-weight="700" fill="#0f172a">多工况关键测点应力演化对比 (MPa)</text>
+<line x1="78" y1="378.0" x2="790" y2="378.0" stroke="#e2e8f0" stroke-width="1" />
+<text x="68" y="382.0" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">0.00</text>
+<line x1="78" y1="312.8" x2="790" y2="312.8" stroke="#e2e8f0" stroke-width="1" />
+<text x="68" y="316.8" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">4.23</text>
+<line x1="78" y1="247.6" x2="790" y2="247.6" stroke="#e2e8f0" stroke-width="1" />
+<text x="68" y="251.6" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">8.47</text>
+<line x1="78" y1="182.4" x2="790" y2="182.4" stroke="#e2e8f0" stroke-width="1" />
+<text x="68" y="186.4" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">12.70</text>
+<line x1="78" y1="117.2" x2="790" y2="117.2" stroke="#e2e8f0" stroke-width="1" />
+<text x="68" y="121.2" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">16.93</text>
+<line x1="78" y1="52.0" x2="790" y2="52.0" stroke="#e2e8f0" stroke-width="1" />
+<text x="68" y="56.0" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">21.17</text>
+<line x1="78.0" y1="52" x2="78.0" y2="378" stroke="#f1f5f9" stroke-width="1" />
+<text x="78.0" y="396" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">0</text>
+<line x1="220.4" y1="52" x2="220.4" y2="378" stroke="#f1f5f9" stroke-width="1" />
+<text x="220.4" y="396" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">20</text>
+<line x1="362.8" y1="52" x2="362.8" y2="378" stroke="#f1f5f9" stroke-width="1" />
+<text x="362.8" y="396" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">40</text>
+<line x1="505.2" y1="52" x2="505.2" y2="378" stroke="#f1f5f9" stroke-width="1" />
+<text x="505.2" y="396" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">60</text>
+<line x1="647.6" y1="52" x2="647.6" y2="378" stroke="#f1f5f9" stroke-width="1" />
+<text x="647.6" y="396" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">80</text>
+<line x1="790.0" y1="52" x2="790.0" y2="378" stroke="#f1f5f9" stroke-width="1" />
+<text x="790.0" y="396" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">100</text>
+<line x1="78" y1="52" x2="78" y2="378" stroke="#334155" stroke-width="1.5" />
+<line x1="78" y1="378" x2="790" y2="378" stroke="#334155" stroke-width="1.5" />
+<text x="434.0" y="424" text-anchor="middle" font-family="Microsoft YaHei,Arial" font-size="12" fill="#334155">加载/开挖步 (Step)</text>
+<text x="22" y="215.0" text-anchor="middle" transform="rotate(-90 22 215.0)" font-family="Microsoft YaHei,Arial" font-size="12" fill="#334155">应力 (MPa)</text>
+<polyline fill="none" stroke="#1d4ed8" stroke-width="2.4" points="78.0,378.0 220.4,313.3 362.8,245.6 505.2,179.3 647.6,125.4 790.0,86.9" />
+<circle cx="78.0" cy="378.0" r="3.2" fill="#1d4ed8" />
+<circle cx="220.4" cy="313.3" r="3.2" fill="#1d4ed8" />
+<circle cx="362.8" cy="245.6" r="3.2" fill="#1d4ed8" />
+<circle cx="505.2" cy="179.3" r="3.2" fill="#1d4ed8" />
+<circle cx="647.6" cy="125.4" r="3.2" fill="#1d4ed8" />
+<circle cx="790.0" cy="86.9" r="3.2" fill="#1d4ed8" />
+<rect x="92" y="59" width="16" height="4" fill="#1d4ed8" />
+<text x="114" y="65" font-family="Microsoft YaHei,Arial" font-size="11.5" fill="#1e293b">CaseA_Baseline</text>
+<polyline fill="none" stroke="#047857" stroke-width="2.4" points="78.0,378.0 220.4,322.6 362.8,265.6 505.2,211.7 647.6,167.0 790.0,137.8" />
+<circle cx="78.0" cy="378.0" r="3.2" fill="#047857" />
+<circle cx="220.4" cy="322.6" r="3.2" fill="#047857" />
+<circle cx="362.8" cy="265.6" r="3.2" fill="#047857" />
+<circle cx="505.2" cy="211.7" r="3.2" fill="#047857" />
+<circle cx="647.6" cy="167.0" r="3.2" fill="#047857" />
+<circle cx="790.0" cy="137.8" r="3.2" fill="#047857" />
+<rect x="257" y="59" width="16" height="4" fill="#047857" />
+<text x="279" y="65" font-family="Microsoft YaHei,Arial" font-size="11.5" fill="#1e293b">CaseB_Reinforced</text>
+<polyline fill="none" stroke="#d97706" stroke-width="2.4" points="78.0,378.0 220.4,330.3 362.8,279.4 505.2,231.7 647.6,191.7 790.0,165.5" />
+<circle cx="78.0" cy="378.0" r="3.2" fill="#d97706" />
+<circle cx="220.4" cy="330.3" r="3.2" fill="#d97706" />
+<circle cx="362.8" cy="279.4" r="3.2" fill="#d97706" />
+<circle cx="505.2" cy="231.7" r="3.2" fill="#d97706" />
+<circle cx="647.6" cy="191.7" r="3.2" fill="#d97706" />
+<circle cx="790.0" cy="165.5" r="3.2" fill="#d97706" />
+<rect x="422" y="59" width="16" height="4" fill="#d97706" />
+<text x="444" y="65" font-family="Microsoft YaHei,Arial" font-size="11.5" fill="#1e293b">CaseC_OptimizedGeom</text>
+</svg>
